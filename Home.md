@@ -1,3 +1,5 @@
+# XboxCtrlrInput Documentation
+
 _This wiki is currently a work in progress._
 
 ### Description
@@ -33,3 +35,4 @@ Coming soon.
 
 #### Static Functions
 
+Coming soon.
