@@ -22,10 +22,10 @@ Coming soon.
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton">XboxButton</a></code></th><td>Used to identify different Xbox buttons.</td>
   </tr>
   <tr>
-    <th><code><a href="http://example.com/">XboxDPad</code></a></th><td>Used to refer to the four D-Pad directions.</td>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad">XboxDPad</code></a></th><td>Used to refer to the four D-Pad directions.</td>
   </tr>
   <tr>
-    <th><code><a href="http://example.com/">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
   </tr>
 </table>
 
