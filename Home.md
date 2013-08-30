@@ -19,13 +19,13 @@ Coming soon.
 
 <table>
   <tr>
-    <th><code>XboxButton</code></th><td>Used to identify different Xbox buttons.</td>
+    <th><code><a href="http://example.com/">XboxButton</a></code></th><td>Used to identify different Xbox buttons.</td>
   </tr>
   <tr>
-    <th><code>XboxDPad</code></th><td>Used to refer to the four D-Pad directions.</td>
+    <th><code><a href="http://example.com/">XboxDPad</code></a></th><td>Used to refer to the four D-Pad directions.</td>
   </tr>
   <tr>
-    <th><code>XboxAxis</code></th><td>Used to identify all of the Xbox's analog inputs.</td>
+    <th><code><a href="http://example.com/">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
   </tr>
 </table>
 
