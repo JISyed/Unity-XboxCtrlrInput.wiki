@@ -19,7 +19,7 @@ Coming soon.
 
 <table>
   <tr>
-    <th><code><a href="http://example.com/">XboxButton</a></code></th><td>Used to identify different Xbox buttons.</td>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton">XboxButton</a></code></th><td>Used to identify different Xbox buttons.</td>
   </tr>
   <tr>
     <th><code><a href="http://example.com/">XboxDPad</code></a></th><td>Used to refer to the four D-Pad directions.</td>
