@@ -6,6 +6,10 @@ _This wiki is currently a work in progress._
 
 Coming soon.
 
+### How to Use
+
+Coming soon.
+
 ### Compatibility
 
 * Should work in Unity 4.x and above. 
