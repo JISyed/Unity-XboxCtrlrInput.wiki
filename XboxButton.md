@@ -14,4 +14,4 @@ enum XboxButton
 }
 ```
 
-![ButtonMap](http://jibransyed.files.wordpress.com/2013/09/xboxbuttonmap.png)
+![ButtonMap](http://jibransyed.files.wordpress.com/2013/09/xboxbuttonmap.png?w=720)
