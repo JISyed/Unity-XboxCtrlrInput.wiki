@@ -7,3 +7,5 @@ enum XboxDPad
     Right
 }
 ```
+
+![DPadMap](http://jibransyed.files.wordpress.com/2013/09/xboxdpadmap.png)
