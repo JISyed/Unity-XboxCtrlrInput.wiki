@@ -1,6 +1,6 @@
 ### Description
 
-`XboxButton` contains a list of buttons found on the Xbox 360 controller. These are used when calling functions like `GetButton()`, `GetButtonDown()`, and `GetButtonUp()`.
+`enum XboxButton` contains a list of buttons found on the Xbox 360 controller. These are used when calling functions like `GetButton()`, `GetButtonDown()`, and `GetButtonUp()`.
 
 ### Contents
 
