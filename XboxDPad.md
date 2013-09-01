@@ -8,4 +8,4 @@ enum XboxDPad
 }
 ```
 
-![DPadMap](http://jibransyed.files.wordpress.com/2013/09/xboxdpadmap.png)
+![DPadMap](http://jibransyed.files.wordpress.com/2013/09/xboxdpadmap.png?w=720)
