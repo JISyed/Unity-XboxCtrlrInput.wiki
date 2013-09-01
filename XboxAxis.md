@@ -10,4 +10,4 @@ enum XboxAxis
 }
 ```
 
-![AxisMap](http://jibransyed.files.wordpress.com/2013/09/xboxaxismap.png)
+![AxisMap](http://jibransyed.files.wordpress.com/2013/09/xboxaxismap.png?w=720)
