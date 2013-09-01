@@ -13,3 +13,5 @@ enum XboxButton
     RightBumper
 }
 ```
+
+![ButtonMap](http://jibransyed.files.wordpress.com/2013/09/xboxbuttonmap.png)
