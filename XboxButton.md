@@ -1,4 +1,4 @@
-```
+```csharp
 enum XboxButton
 {
     A,
@@ -13,4 +13,3 @@ enum XboxButton
     RightBumper
 }
 ```
-
