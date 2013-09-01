@@ -9,3 +9,5 @@ enum XboxAxis
     RightTrigger
 }
 ```
+
+![AxisMap](http://jibransyed.files.wordpress.com/2013/09/xboxaxismap.png)
