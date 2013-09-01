@@ -1,3 +1,9 @@
+### Description
+
+`XboxButton` contains a list of buttons found on the Xbox 360 controller. These are used when calling functions like `GetButton()`, `GetButtonDown()`, and `GetButtonUp()`.
+
+### Contents
+
 ```csharp
 enum XboxButton
 {
@@ -13,5 +19,7 @@ enum XboxButton
     RightBumper
 }
 ```
+
+### Button Map
 
 ![ButtonMap](http://jibransyed.files.wordpress.com/2013/09/xboxbuttonmap.png?w=720)
