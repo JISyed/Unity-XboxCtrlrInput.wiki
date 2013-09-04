@@ -8,7 +8,7 @@ Coming soon.
 
 ### How to Use
 
-Coming soon.
+**On Mac:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).
 
 ### Compatibility
 
