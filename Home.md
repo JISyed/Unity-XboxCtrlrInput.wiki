@@ -40,7 +40,7 @@ _This wiki is currently a work in progress._
 
 #### Static Variables
 
-Coming soon.
+There are none, as of yet anyway.
 
 #### Static Functions
 
