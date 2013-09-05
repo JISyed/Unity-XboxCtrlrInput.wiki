@@ -13,7 +13,9 @@ _This wiki is currently a work in progress._
 
 ### How to Use
 
-**On Mac:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).
+...
+
+**Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).
 
 ### Compatibility
 
