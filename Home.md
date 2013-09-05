@@ -1,7 +1,5 @@
 # XboxCtrlrInput Documentation
 
-_This wiki is currently a work in progress._
-
 ### Description
 
 `XboxCtrlrInput` is a C# class for Unity3D that handles Xbox 360 controller input. It's used in the same way as Unity's `Input` class. The goals of `XboxCtrlrInput` are:
