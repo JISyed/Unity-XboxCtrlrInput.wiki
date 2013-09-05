@@ -1,1 +1,45 @@
-Coming soon.
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+
+### Signature
+
+```csharp
+static bool GetButtonUp(XboxButton button);
+static bool GetButtonUp(XboxButton button, int controllerNumber);
+```
+
+### Description
+
+`GetButtonUp()` returns `true` the moment the specified `XboxButton` was released. The button had to be pressed down prior, and then released. It will return `false` any frame after the moment the button was released. This is useful for interacting with menu selection with an Xbox controller, for example.
+
+### Parameters
+
+ * `XboxButton button` : An identifier for the Xbox button you want to test. Please refer to [XboxButton](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton) for all possible buttons.
+
+ * `int controllerNumber` : An identifier for the specific controller on which to test the button. If this parameter isn't provided, all connected controllers will be tested for the specified button.
+
+### Example 
+
+The example demonstrates the use of `GetButtonDown()` if you wanted any player to select "Begin Game" with the 'Start' button.
+
+```csharp
+using UnityEngine;
+
+public class MenuExample : MonoBehavior
+{
+    public bool isBeginGameSelected = true;    
+
+    void Update()
+    {
+        if( XboxCtrlrInput.GetButtonUp(XboxButton.Start) )
+        {
+            if(isBeginGameSelected)
+            {
+                // Begin the game
+                Application.LoadLevel("scnLevel1");
+            }
+        }
+    }
+}
+```
+
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
