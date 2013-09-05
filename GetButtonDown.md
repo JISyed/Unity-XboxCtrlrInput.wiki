@@ -9,7 +9,7 @@ static bool GetButtonDown(XboxButton button, int controllerNumber);
 
 ### Description
 
-`GetButtonDown()` returns `true` the single moment the specified `XboxButton` was pressed down. If the specified button was pressed down after that moment, it will return `false`. This is useful if you want the player to press down a button, but didn't intend for the button to be *held* down.
+`GetButtonDown()` returns `true` the single moment the specified `XboxButton` was pressed down. If the specified button was pressed down after that moment, it will return `false`. It will return `true` again if the button was released and then pressed down again. This is useful if you want the player to press down a button, but didn't intend for the button to be *held* down.
 
 ### Parameters
 
