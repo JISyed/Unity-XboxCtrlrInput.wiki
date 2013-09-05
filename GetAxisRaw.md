@@ -19,7 +19,7 @@ static float GetAxisRaw(XboxAxis axis, int controllerNumber);
 
 ### Example 
 
-The example demonstrates the use of `GetAxisRaw()` if you wanted a particular player to move in 360° along the X/Z plane with the Xbox's left stick. Two axis are required for this. This example is the same as the [`GetAxis()` example](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxis#example) except you provide your own smoothing algorithm.
+The example demonstrates the use of `GetAxisRaw()` if you wanted a particular player to move in 360° along the X/Z plane with the Xbox's left stick. Two axis are required for this. This example is the same as the `GetAxis()` [example](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxis#example) except you provide your own smoothing algorithm.
 
 ```csharp
 using UnityEngine;
