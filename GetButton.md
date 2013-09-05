@@ -19,5 +19,23 @@ static bool GetButton(XboxButton button, int controllerNumber);
 
 ### Example 
 
+The example demonstrates the use of `GetButton()` if you wanted a particular player to continuously fire laser with the 'A' button.
+
+```csharp
+using UnityEngine;
+
+public class PlayerExample : MonoBehavior
+{
+    public int playerNumber = 1;
+    
+    void Update()
+    {
+        if( XboxCtrlrInput.GetButton(XboxButton.A, playerNumber) )
+        {
+            // Fire lasers here!
+        }
+    }
+}
+```
 
 [<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
