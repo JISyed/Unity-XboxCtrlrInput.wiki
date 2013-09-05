@@ -1,1 +1,42 @@
-Coming soon.
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+
+### Signature
+
+```csharp
+static bool GetButtonDown(XboxButton button);
+static bool GetButtonDown(XboxButton button, int controllerNumber);
+```
+
+### Description
+
+`GetButtonDown()` returns `true` the single moment the specified `XboxButton` was pressed down. If the specified button was pressed down after that moment, it will return `false`. This is useful if you want the player to press down a button, but didn't intend for the button to be *held* down.
+
+### Parameters
+
+ * `XboxButton button` : An identifier for the Xbox button you want to test. Please refer to [XboxButton](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton) for all possible buttons.
+
+ * `int controllerNumber` : An identifier for the specific controller on which to test the button. If this parameter isn't provided, all connected controllers will be tested for the specified button.
+
+### Example 
+
+The example demonstrates the use of `GetButtonDown()` if you wanted a particular player to fire one missile from a single press of the 'B' button.
+
+```csharp
+using UnityEngine;
+
+public class PlayerExample : MonoBehavior
+{
+    public int playerNumber = 1;
+    
+    void Update()
+    {
+        if( XboxCtrlrInput.GetButtonDown(XboxButton.B, playerNumber) )
+        {
+            // Fire the missile!
+            // This only only run once until the button is released and pressed down again.
+        }
+    }
+}
+```
+
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
