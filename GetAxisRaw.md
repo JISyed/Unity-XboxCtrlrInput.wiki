@@ -43,13 +43,16 @@ public class PlayerExample : MonoBehavior
         
         prevAxisX = axisX;
         prevAxisY = axisY;
-
+        
+        // Get the axis
         axisX = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickX, playerNumber);
         axisY = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickY, playerNumber);
-
+        
+        // Smooth the axis
         axisX = AxisSmoothing(axisX, prevAxisX);
         axisY = AxisSmoothing(axisY, prevAxisY);
         
+        // Apply new position
         float newPosX = newPosition.x + (axisX * walkingSpeed * Time.deltaTime);
         float newPosZ = newPosition.z + (axisY * walkingSpeed * Time.deltaTime);
 
@@ -57,6 +60,7 @@ public class PlayerExample : MonoBehavior
         transform.position = newPosition;
     }
 
+    // For applying your own smoothing filter.
     private float AxisSmoothing(float currAxis, float prevAxis)
     {
         // Perform your smoothing filter voodoo here.
