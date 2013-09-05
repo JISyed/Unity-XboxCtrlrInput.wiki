@@ -1,1 +1,46 @@
-Coming soon.
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+
+### Signature
+
+```csharp
+static bool GetDPad(XboxDPad padDirection);
+static bool GetDPad(XboxDPad padDirection, int controllerNumber);
+```
+
+### Description
+
+`GetDPad()` returns `true` at any frame the specified D-Pad direction is pressed down. This would be useful for arcade-style movement, for example.
+
+### Parameters
+
+ * `XboxDPad padDirection` : An identifier for the specified D-Pad direction you want to test. Please refer to [XboxDPad](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad).
+
+ * `int controllerNumber` : An identifier for the specific controller on which to test the D-Pad. If this parameter isn't provided, all connected controllers will be tested for the specified D-Pad direction.
+
+### Example 
+
+The example demonstrates the use of `GetDPad()` if you wanted a particular player to walk right.
+
+```csharp
+using UnityEngine;
+
+public class PlayerExample : MonoBehavior
+{
+    public int playerNumber = 1;
+    public float walkingSpeed = 7.0f;    
+
+    void Update()
+    {
+        if( XboxCtrlrInput.GetDPad(XboxDPad.Right, playerNumber) )
+        {
+            // Walk right
+            Vector3 newPosition = transform.position;
+            float newPos = newPosition.x + (walkingSpeed * Time.deltaTime);
+            newPosition = new Vector3(newPos, transform.position.y, transform.position.z);
+            transform.position = newPosition;
+        }
+    }
+}
+```
+
+[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
