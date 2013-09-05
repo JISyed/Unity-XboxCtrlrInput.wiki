@@ -9,7 +9,7 @@ static float GetAxis(XboxAxis axis, int controllerNumber);
 
 ### Description
 
-`GetAxis()` returns a float value of the specified axis. If the specified axis is a trigger, it will return a number between `0.0f` and `1.0f`. For all other axis, it will return a number between `-1.0f` and `1.0f`. If `GetAxis()` returns `0.0f`, the specified axis is probably in its resting position (this varies depending how the [Dead value](http://docs.unity3d.com/Documentation/Components/class-InputManager.html) was defined). `GetAxis()` can be used to move a character in 360 direction, for example.
+`GetAxis()` returns a float value of the specified axis. If the specified axis is a trigger, it will return a number between `0.0f` and `1.0f`. For all other axis, it will return a number between `-1.0f` and `1.0f`. If `GetAxis()` returns `0.0f`, the specified axis is probably in its resting position (this varies depending how the [Dead value](http://docs.unity3d.com/Documentation/Components/class-InputManager.html) was defined). `GetAxis()` can be used to move a character in 360° direction, for example.
 
 ### Parameters
 
@@ -19,7 +19,7 @@ static float GetAxis(XboxAxis axis, int controllerNumber);
 
 ### Example 
 
-The example demonstrates the use of `GetAxis()` if you wanted a particular player to move in 360 along the X/Z plane with the Xbox's left stick. Two axis are required for this.
+The example demonstrates the use of `GetAxis()` if you wanted a particular player to move in 360° along the X/Z plane with the Xbox's left stick. Two axis are required for this.
 
 ```csharp
 using UnityEngine;
