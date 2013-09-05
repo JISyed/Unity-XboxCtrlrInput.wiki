@@ -22,6 +22,10 @@ _This wiki is currently a work in progress._
 * Example project requires Unity 4.2 or above.
 * This class was mostly designed for desktop/laptop games in mind. This is not for console or mobile development.
 
+### Issues
+
+Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) for the latest issues.
+
 ### Reference
 
 #### Enumerations
