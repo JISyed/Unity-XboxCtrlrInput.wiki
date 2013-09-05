@@ -9,24 +9,30 @@ _This wiki is currently a work in progress._
 1.   To be able to make simple calls to Xbox controller input that works on Mac, Windows, and Linux (Ubuntu),
 2.   And to be able to handle multiple Xbox controllers that works as you expect.
 
-`XboxCtrlrInput.cs` itself is not a Unity script and thus does not need to be attached to any GameObject. Unity's `Input` class works in a similar way. Also like `Input`, you cannot inherit from `XboxCtrlrInput` because it's a sealed class. `XboxCtrlrInput` should work on older versions of Unity that support joystick input.
+`XboxCtrlrInput.cs` itself is not a Unity script and thus does not need to be attached to any GameObject. Unity's `Input` class works in a similar way. Also like `Input`, you cannot inherit from `XboxCtrlrInput` because it's a sealed class. `XboxCtrlrInput` should work on older versions of Unity that support joystick input.  
+
 
 ### How to Use
 
-...
+Download the [XboxCtrlrInput class file](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) and then put it into your Unity project under the `Assets/` folder. It can be anywhere in that folder.
 
-**Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).
+It's not a `MonoBehavior`, so no need to attach it like a script.
+
+**Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).  
+
 
 ### Compatibility
 
-* Should work in Unity 4.x and above. 
-* Might work in previous versions as long as they support joystick input (like `Keycode.JoystickButton0`).
-* Example project requires Unity 4.2 or above.
-* This class was mostly designed for desktop/laptop games in mind. This is not for console or mobile development.
+* The code in `XboxCtrlrInput.cs` should work in Unity 4.x and above. 
+* It might work in previous versions as long as they support joystick input.
+* The example project requires Unity 4.2 or above (mostly due to the free text asset serialization).
+* This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.  
+
 
 ### Issues
 
-Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) for the latest issues.
+Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) for the latest issues.  
+
 
 ### Reference
 
