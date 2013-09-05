@@ -33,7 +33,7 @@ public class PlayerExample : MonoBehavior
         if( XboxCtrlrInput.GetButtonDown(XboxButton.B, playerNumber) )
         {
             // Fire the missile!
-            // This only only run once until the button is released and pressed down again.
+            // This will only run once until the button is released and pressed down again.
         }
     }
 }
