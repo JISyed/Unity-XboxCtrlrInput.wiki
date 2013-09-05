@@ -9,7 +9,7 @@ static bool GetButton(XboxButton button, int controllerNumber);
 
 ### Description
 
-`GetButton()` returns `true` if the specified `[XboxButton](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton)` was pressed down at any frame. This would be useful for controls that would require the player to hold down a button, for example.
+`GetButton()` returns `true` if the specified `XboxButton` was pressed down at any frame. This would be useful for controls that would require the player to hold down a button, for example.
 
 ### Parameters
 
