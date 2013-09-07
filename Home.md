@@ -21,13 +21,16 @@ It's not a `MonoBehavior`, so no need to attach it like a script.
 **Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).  
 
 
-### Compatibility
+### Software Compatibility
 
 * The code in `XboxCtrlrInput.cs` should work in Unity 4.x and above. 
 * It might work in previous versions as long as they support joystick input.
 * The example project requires Unity 4.2 or above (mostly due to the free text asset serialization).
 * This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.  
 
+### What Works
+
+Coming soon.
 
 ### Issues
 
