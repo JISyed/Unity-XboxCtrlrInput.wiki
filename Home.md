@@ -30,7 +30,7 @@ It's not a `MonoBehavior`, so no need to attach it like a script.
 
 ### What Works
 
-Coming soon.
+If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) page.
 
 ### Issues
 
