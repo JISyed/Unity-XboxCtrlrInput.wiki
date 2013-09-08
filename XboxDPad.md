@@ -18,6 +18,6 @@ enum XboxDPad
 
 ### D-Pad Map
 
-![DPadMap](http://jibransyed.files.wordpress.com/2013/09/xboxdpadmap.png?w=720)
+![DPadMap](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/XboxControllerAllDPad.svg/800px-XboxControllerAllDPad.svg.png)
 
 [<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
