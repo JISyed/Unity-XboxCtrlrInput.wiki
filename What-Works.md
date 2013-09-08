@@ -12,29 +12,29 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### Buttons
 
-* A, B, X, Y ( *In Editor* )
-* Start and Back ( *In Editor* )
-* LeftStick pressing ( *In Editor* )
-* RightStick pressing ( *In Editor* )
-* LeftBumper ( *In Editor* )
-* RightBumper ( *In Editor* )
+* A, B, X, Y ( *In Editor, Web Player, and Native Player* )
+* Start and Back ( *In Editor, Web Player, and Native Player* )
+* LeftStick pressing ( *In Editor, Web Player, and Native Player* )
+* RightStick pressing ( *In Editor, Web Player, and Native Player* )
+* LeftBumper ( *In Editor, Web Player, and Native Player* )
+* RightBumper ( *In Editor, Web Player, and Native Player* )
 
 
 ##### Axis
 
-* LeftStickX ( *In Editor* )
-* LeftStickY ( *In Editor* )
-* RightStickX ( *In Editor* )
-* RightStickY ( *In Editor* )
-* LeftTrigger ( *In Editor* ) ( **Only with single-player input.** See [Issue #4](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/4))
-* RightTrigger ( *In Editor* ) ( **Only with single-player input.** See [Issue #4](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/4))
+* LeftStickX ( *In Editor, Web Player, and Native Player* )
+* LeftStickY ( *In Editor, Web Player, and Native Player* )
+* RightStickX ( *In Editor, Web Player, and Native Player* )
+* RightStickY ( *In Editor, Web Player, and Native Player* )
+* LeftTrigger ( *In Editor, Web Player, and Native Player* )
+* RightTrigger ( *In Editor, Web Player, and Native Player* )
 
 ##### D-Pad
 
-* Up ( *In Editor* )
-* Down ( *In Editor* )
-* Left ( *In Editor* )
-* Right ( *In Editor* )
+* Up ( *In Editor, Web Player, and Native Player* )
+* Down ( *In Editor, Web Player, and Native Player* )
+* Left ( *In Editor, Web Player, and Native Player* )
+* Right ( *In Editor, Web Player, and Native Player* )
 
 
 ### Mac OSX
