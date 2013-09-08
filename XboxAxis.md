@@ -22,6 +22,6 @@ enum XboxAxis
 
 ### Axis Map
 
-![AxisMap](http://jibransyed.files.wordpress.com/2013/09/xboxaxismap.png?w=720)
+![AxisMap](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/XboxControllerAllAxis.svg/800px-XboxControllerAllAxis.svg.png)
 
 [<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
