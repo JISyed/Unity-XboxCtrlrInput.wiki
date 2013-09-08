@@ -1,3 +1,5 @@
+[<- Back to Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+
 This page is meant to tell end-users and developers what currently works. If something here claims to work but doesn't from your experience, [report a bug](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/new).
 
 ## Mappings
@@ -8,3 +10,5 @@ Coming soon.
 
 * In the Unity player (i.e. a build), if a controller get's unplugged and you plug it back in the same port, the controller-to-player mapping should still work. Only tested with a native Windows build so far. *Not* tested in the editor.
 * Assuming you ignored the player indicator lights on the Xbox controllers (see [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5)), the number of controllers plugged in does correspond to the number of players being controlled. For example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
+
+[<- Back to Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
