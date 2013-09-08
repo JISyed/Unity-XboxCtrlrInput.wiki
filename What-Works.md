@@ -8,7 +8,7 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
 
-**Environment Key**
+### Environment Key
 * **E** = Unity Editor
 * **W** = Web Player
 * **P32** = Native Unity 32-bit Player
