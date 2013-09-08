@@ -45,6 +45,8 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ### Mac OSX
 
+**Note:** Input in native builds not working at all. See [Issue #1](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/1).
+
 ##### Buttons
 
 Coming soon.
