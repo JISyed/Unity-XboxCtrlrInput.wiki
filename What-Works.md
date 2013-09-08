@@ -12,15 +12,29 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### Buttons
 
-Coming soon.
+* A, B, X, Y ( *In Editor* )
+* Start and Back ( *In Editor* )
+* LeftStick pressing ( *In Editor* )
+* RightStick pressing ( *In Editor* )
+* LeftBumper ( *In Editor* )
+* RightBumper ( *In Editor* )
+
 
 ##### Axis
 
-Coming soon.
+* LeftStickX ( *In Editor* )
+* LeftStickY ( *In Editor* )
+* RightStickX ( *In Editor* )
+* RightStickY ( *In Editor* )
+* LeftTrigger ( *In Editor* ) ( **Only with single-player input.** See [Issue #4](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/4))
+* RightTrigger ( *In Editor* ) ( **Only with single-player input.** See [Issue #4](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/4))
 
 ##### D-Pad
 
-Coming soon.
+* Up ( *In Editor* )
+* Down ( *In Editor* )
+* Left ( *In Editor* )
+* Right ( *In Editor* )
 
 
 ### Mac OSX
