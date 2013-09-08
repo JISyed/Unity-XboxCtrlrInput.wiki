@@ -62,7 +62,7 @@ Coming soon.
 
 ### Linux (Mostly Ubuntu)
 
-**Note:** Unity Linux Player treats `GetButtonDown()` as `GetButton()`. See [Issue #2](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/2). 
+**Note:** Unity Linux Player treats [`GetButtonDown()`](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButtonDown) as [`GetButton()`](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButton). See [Issue #2](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/2). 
 
 ##### Buttons
 
