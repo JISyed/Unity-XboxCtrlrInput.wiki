@@ -26,6 +26,6 @@ enum XboxButton
 
 ### Button Map
 
-![ButtonMap](http://jibransyed.files.wordpress.com/2013/09/xboxbuttonmap.png?w=720)
+![ButtonMap](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/XboxControllerAllButtons.svg/800px-XboxControllerAllButtons.svg.png)
 
 [<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
