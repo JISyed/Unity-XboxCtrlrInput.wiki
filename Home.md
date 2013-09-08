@@ -2,7 +2,7 @@
 
 ### Description
 
-`XboxCtrlrInput` is a C# class for Unity3D that handles Xbox 360 controller input. It's used in the same way as Unity's `Input` class. The goals of `XboxCtrlrInput` are:
+`XboxCtrlrInput` is a C# class for Unity3D that handles Xbox 360 controller input. It's used in the same way as Unity's [`Input`](http://docs.unity3d.com/Documentation/ScriptReference/Input.html) class. The goals of `XboxCtrlrInput` are:
 
 1.   To be able to make simple calls to Xbox controller input that works on Mac, Windows, and Linux (Ubuntu),
 2.   And to be able to handle multiple Xbox controllers that works as you expect.
@@ -16,7 +16,7 @@ Download the [XboxCtrlrInput class file](https://github.com/JISyed/Unity-XboxCtr
 
 Next, take the [copy of the Unity Input Manager](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/InputManagerCopy.txt) and replace the contents of your project's `/ProjectSettings/InputManager.asset` with the contents of the copy.
 
-It's not a `MonoBehavior`, so no need to attach it like a script.
+It's not a [`MonoBehavior`](http://docs.unity3d.com/Documentation/ScriptReference/MonoBehaviour.html), so no need to attach it like a script.
 
 **Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).  
 
