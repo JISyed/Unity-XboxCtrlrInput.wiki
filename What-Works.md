@@ -8,33 +8,39 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
 
+**Environment Key**
+* **E** = Unity Editor
+* **W** = Web Player
+* **P32** = Native Unity 32-bit Player
+* **P64** = Native Unity 64-bit Player
+
 ### Windows
 
 ##### Buttons
 
-* A, B, X, Y ( *In Editor, Web Player, and Native Player* )
-* Start and Back ( *In Editor, Web Player, and Native Player* )
-* LeftStick pressing ( *In Editor, Web Player, and Native Player* )
-* RightStick pressing ( *In Editor, Web Player, and Native Player* )
-* LeftBumper ( *In Editor, Web Player, and Native Player* )
-* RightBumper ( *In Editor, Web Player, and Native Player* )
+* A, B, X, Y ( **E**, **W**, **P32**, **P64** )
+* Start and Back ( **E**, **W**, **P32**, **P64** )
+* LeftStick pressing ( **E**, **W**, **P32**, **P64** )
+* RightStick pressing ( **E**, **W**, **P32**, **P64** )
+* LeftBumper ( **E**, **W**, **P32**, **P64** )
+* RightBumper ( **E**, **W**, **P32**, **P64** )
 
 
 ##### Axis
 
-* LeftStickX ( *In Editor, Web Player, and Native Player* )
-* LeftStickY ( *In Editor, Web Player, and Native Player* )
-* RightStickX ( *In Editor, Web Player, and Native Player* )
-* RightStickY ( *In Editor, Web Player, and Native Player* )
-* LeftTrigger ( *In Editor, Web Player, and Native Player* )
-* RightTrigger ( *In Editor, Web Player, and Native Player* )
+* LeftStickX ( **E**, **W**, **P32**, **P64** )
+* LeftStickY ( **E**, **W**, **P32**, **P64** )
+* RightStickX ( **E**, **W**, **P32**, **P64** )
+* RightStickY ( **E**, **W**, **P32**, **P64** )
+* LeftTrigger ( **E**, **W**, **P32**, **P64** )
+* RightTrigger ( **E**, **W**, **P32**, **P64** )
 
 ##### D-Pad
 
-* Up ( *In Editor, Web Player, and Native Player* )
-* Down ( *In Editor, Web Player, and Native Player* )
-* Left ( *In Editor, Web Player, and Native Player* )
-* Right ( *In Editor, Web Player, and Native Player* )
+* Up ( **E**, **W**, **P32**, **P64** )
+* Down ( **E**, **W**, **P32**, **P64** )
+* Left ( **E**, **W**, **P32**, **P64** )
+* Right ( **E**, **W**, **P32**, **P64** )
 
 
 ### Mac OSX
