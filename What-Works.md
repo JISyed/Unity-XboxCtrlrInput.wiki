@@ -4,7 +4,54 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ## Mappings
 
+### Input Map
+
+![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
+
+### Windows
+
+##### Buttons
+
 Coming soon.
+
+##### Axis
+
+Coming soon.
+
+##### D-Pad
+
+Coming soon.
+
+
+### Mac OSX
+
+##### Buttons
+
+Coming soon.
+
+##### Axis
+
+Coming soon.
+
+##### D-Pad
+
+Coming soon.
+
+
+### Linux (Mostly Ubuntu)
+
+##### Buttons
+
+Coming soon.
+
+##### Axis
+
+Coming soon.
+
+##### D-Pad
+
+Coming soon.
+
 
 ## Multiplayer Input
 
