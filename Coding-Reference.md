@@ -1,4 +1,8 @@
-#### Enumerations
+This page features all the enumerations and classes that exist in the `XboxCtrlrInput` namespace.
+
+### Enumerations
+
+These are the enumerations that exist in the `XboxCtrlrInput` namespace.
 
 <table>
   <tr>
@@ -11,6 +15,10 @@
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
   </tr>
 </table>
+
+### The XCI Class
+
+The XCI class contains the following:
 
 #### Static Variables
 
