@@ -44,7 +44,7 @@ If you want to find out what currently works (such as button mappings), refer to
 Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) for the latest issues.  
 
 
-### Reference
+### Coding Reference
 
 #### Enumerations
 
