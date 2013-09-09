@@ -62,19 +62,25 @@ Coming soon.
 
 ### Linux (Mostly Ubuntu)
 
-**Note:** Unity Linux Player treats [`GetButtonDown()`](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButtonDown) as [`GetButton()`](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButton). See [Issue #2](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/2). 
-
 ##### Buttons
 
-Coming soon.
+* A, B, X, Y ( **P64** )
+* Start and Back ( **P64** )
+* LeftStick pressing ( **P64** )
+* RightStick pressing ( **P64** )
+* LeftBumper ( **P64** )
+* RightBumper ( **P64** )
+
 
 ##### Axis
 
-Coming soon.
+* LeftStickX ( **P64** )
+* LeftStickY ( **P64** )
+
 
 ##### D-Pad
 
-Coming soon.
+* *No direction works as expected yet.*
 
 
 ## Multiplayer Input
