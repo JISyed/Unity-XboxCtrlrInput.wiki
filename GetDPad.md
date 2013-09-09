@@ -44,4 +44,8 @@ public class PlayerExample : MonoBehavior
 }
 ```
 
+### D-Pad Map
+
+![DPadMap](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/XboxControllerAllDPad.svg/800px-XboxControllerAllDPad.svg.png)
+
 [<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
