@@ -47,4 +47,9 @@ public class PlayerExample : MonoBehavior
 }
 ```
 
+### Axis Map
+
+![AxisMap](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/XboxControllerAllAxis.svg/800px-XboxControllerAllAxis.svg.png)
+
+
 [<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
