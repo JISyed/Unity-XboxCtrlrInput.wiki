@@ -106,7 +106,8 @@ This is a list of multiplayer (and single player) features for getting joystick 
 If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
 
 * Works on Windows native Unity Player
-* Works in Mac editor with any number of joysticks. 
+* Works in Mac editor with any number of joysticks.
+* In Mac Web Player, unplugging sometimes swaps controller ID and player ID. 
 * *Not* tested in Windows editor.
 * Does *not* work in Ubuntu 13.04.
 
