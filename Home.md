@@ -36,7 +36,7 @@ bool didPressA = XCI.GetButton(XboxButton.A);
 * The example project requires Unity 4.2 or above (mostly due to the free text asset serialization).
 * This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.  
 
-### What Works
+### What Works?
 
 If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) page.
 
