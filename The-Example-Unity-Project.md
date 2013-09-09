@@ -12,11 +12,11 @@ It must be noted that this demo has no real gameplay in it. It solely demonstrat
 
 ### Functionality
 
-#### Movement
+#### Tilting the Left and Right Sticks
 
 Use the left stick to move the player quickly. Use the right stick to move the player slowly (3/10ths the speed).
 
-#### Pressing the Left and Right Stick
+#### Pressing the Left and Right Sticks
 
 Press the left stick to jump. Press the right stick to slam towards the ground.
 
