@@ -13,15 +13,15 @@ For a step-by-step explanation on how to use `XboxCtrlrInput`, refer to the [How
 
 ### Coding Reference
 
-For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) page.
+For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) wiki page.
 
 ### What Works?
 
-If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) page. Compatibility information can also be found there.
+If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) wiki page. Compatibility information can also be found there.
 
 ### Issues
 
-Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) for the latest issues.  
+Please refer to the repo's [Issues](https://github.com/JISyed/Unity-XboxCtrlrInput/issues) section for the latest issues.  
 
 
 ### About the Example Unity Project
