@@ -48,6 +48,6 @@ Pressing on a D-Pad should shoot long black bullets that travel in the correspon
 
 #### A, B, X, and Y
 
-The A, B, X, and Y buttons (i.e. the colored buttons) should shoot colored bullets that correspond to the button's color and direction on the controller. For example, Pressing the B button should spawn a red bullet going right.
+The A, B, X, and Y buttons (i.e. the colored buttons) should shoot colored bullets that correspond to the button's color and direction on the controller. For example, Pressing the B button should spawn a red bullet going right. The picture below shows what happens when you press A.
 
 ![abxyScreen](http://jibransyed.files.wordpress.com/2013/09/screen-shot-2013-09-09-at-3-26-00-pm.png)
