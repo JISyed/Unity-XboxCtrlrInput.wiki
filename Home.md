@@ -46,7 +46,7 @@ Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput
 
 ### About the Example Unity Project
 
-The `XboxCtrlrInput` repo includes the necessary files to get Xbox input in Unity, as mentioned in "How To Use" section above. It also includes an example Unity project for demoing the capabilities. The project requires Unity 4.2 or above because it makes use of features that became free in Unity 4.2, including text serialization and shadow rendering.
+The `XboxCtrlrInput` repo includes the necessary files to get Xbox input in Unity, as mentioned in "How To Use" section above. It also includes an example Unity project for demoing the capabilities. Although the essential `XboxCtrlrInput` files should work in older versions of Unity, the demo project requires Unity 4.2 or above because it makes use of features that became free in Unity 4.2, including text serialization and shadow rendering.
 
 Get comprehensive information about what's in the demo the [Example Unity Project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) page.
 
