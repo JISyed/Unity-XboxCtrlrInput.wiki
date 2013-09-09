@@ -23,6 +23,7 @@ The example demonstrates the use of `GetDPad()` if you wanted a particular playe
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
@@ -31,7 +32,7 @@ public class PlayerExample : MonoBehavior
 
     void Update()
     {
-        if( XboxCtrlrInput.GetDPad(XboxDPad.Right, playerNumber) )
+        if( XCI.GetDPad(XboxDPad.Right, playerNumber) )
         {
             // Walk right
             Vector3 newPosition = transform.position;
