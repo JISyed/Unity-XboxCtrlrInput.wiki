@@ -43,4 +43,8 @@ public class MenuExample : MonoBehavior
 }
 ```
 
+### Button Map
+
+![ButtonMap](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/XboxControllerAllButtons.svg/800px-XboxControllerAllButtons.svg.png)
+
 [<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
