@@ -23,6 +23,7 @@ The example demonstrates the use of `GetButtonDown()` if you wanted any player t
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class MenuExample : MonoBehavior
 {
@@ -30,7 +31,7 @@ public class MenuExample : MonoBehavior
 
     void Update()
     {
-        if( XboxCtrlrInput.GetButtonUp(XboxButton.Start) )
+        if( XCI.GetButtonUp(XboxButton.Start) )
         {
             if(isBeginGameSelected)
             {
