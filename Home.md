@@ -2,14 +2,13 @@
 
 ### Description
 
-`XboxCtrlrInput` is a C# class for Unity3D that handles Xbox 360 controller input. It's used in the same way as Unity's [`Input`](http://docs.unity3d.com/Documentation/ScriptReference/Input.html) class. The goals of `XboxCtrlrInput` are:
+`XboxCtrlrInput` is a wrapper written in C# for Unity3D that handles Xbox 360 controller input. It's used in the same way as Unity's [`Input`](http://docs.unity3d.com/Documentation/ScriptReference/Input.html) class. The goals of `XboxCtrlrInput` are:
 
 1.   To be able to make simple calls to Xbox controller input that works on Mac, Windows, and Linux (Ubuntu),
 2.   And to be able to handle multiple Xbox controllers that works as you expect.
 
-`XboxCtrlrInput.cs` itself is not a Unity script and thus does not need to be attached to any GameObject. Unity's `Input` class works in a similar way. Also like `Input`, you cannot inherit from `XboxCtrlrInput` because it's a sealed class. `XboxCtrlrInput` should work on older versions of Unity that support joystick input.  
+`XboxCtrlrInput.cs` itself is not a Unity script and thus does not need to be attached to any GameObject, since it contains no [`MonoBehavior`](http://docs.unity3d.com/Documentation/ScriptReference/MonoBehaviour.html)s. Unity's `Input` class works in a similar way. `XboxCtrlrInput` should work on older versions of Unity that support joystick input.  
 
-It's not a [`MonoBehavior`](http://docs.unity3d.com/Documentation/ScriptReference/MonoBehaviour.html), so no need to attach it like a script.
 
 ### How to Use
 
