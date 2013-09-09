@@ -1,3 +1,5 @@
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+
 This page features all the enumerations and classes that exist in the `XboxCtrlrInput` namespace.
 
 ### Enumerations
@@ -46,3 +48,5 @@ There are none, as of yet anyway.
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxisRaw">GetAxisRaw()</code></a></th><td>Returns the analog number of the specified axis without Unity's smoothing filter.</td>
   </tr>
 </table>
+
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
