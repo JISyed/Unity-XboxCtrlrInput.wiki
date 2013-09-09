@@ -23,6 +23,7 @@ The example demonstrates the use of `GetButton()` if you wanted a particular pla
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
