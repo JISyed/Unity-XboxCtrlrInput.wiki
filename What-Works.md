@@ -1,4 +1,4 @@
-[<- Back to Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
 
 This page is meant to tell end-users and developers what currently works. If something here claims to work but doesn't from your experience, [report a bug](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/new).
 
@@ -136,4 +136,4 @@ Assuming you ignored the player indicator lights on the Xbox controllers (see [I
  * This feature assumes that no controller was unplugged while the game was open.
  * As mentioned above, you have to ignore the player indicator light on your Xbox 360 controller. [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5) explains this.
 
-[<- Back to Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
