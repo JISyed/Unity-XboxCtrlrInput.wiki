@@ -45,33 +45,33 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ### Mac OSX
 
-**Note:** Input in native builds not working at all. See [Issue #1](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/1).
+**Note:** Input in native 64-bit builds not working. See [Issue #1](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/1).
 
 ##### Buttons
 
-* A, B, X, Y ( **E**, **W** )
-* Start and Back ( **E**, **W** )
-* LeftStick pressing ( **E**, **W** )
-* RightStick pressing ( **E**, **W** )
-* LeftBumper ( **E**, **W** )
-* RightBumper ( **E**, **W** )
+* A, B, X, Y ( **E**, **W**, **P32** )
+* Start and Back ( **E**, **W**, **P32** )
+* LeftStick pressing ( **E**, **W**, **P32** )
+* RightStick pressing ( **E**, **W**, **P32** )
+* LeftBumper ( **E**, **W**, **P32** )
+* RightBumper ( **E**, **W**, **P32** )
 
 
 ##### Axis
 
-* LeftStickX ( **E**, **W** )
-* LeftStickY ( **E**, **W** )
-* RightStickX ( **E**, **W** )
-* RightStickY ( **E**, **W** )
-* LeftTrigger ( **E**, **W** )
-* RightTrigger ( **E**, **W** )
+* LeftStickX ( **E**, **W**, **P32** )
+* LeftStickY ( **E**, **W**, **P32** )
+* RightStickX ( **E**, **W**, **P32** )
+* RightStickY ( **E**, **W**, **P32** )
+* LeftTrigger ( **E**, **W**, **P32** )
+* RightTrigger ( **E**, **W**, **P32** )
 
 ##### D-Pad
 
-* Up ( **E**, **W** )
-* Down ( **E**, **W** )
-* Left ( **E**, **W** )
-* Right ( **E**, **W** )
+* Up ( **E**, **W**, **P32** )
+* Down ( **E**, **W**, **P32** )
+* Left ( **E**, **W**, **P32** )
+* Right ( **E**, **W**, **P32** )
 
 
 ### Linux (Ubuntu 13.04 with default Xpad drivers)
