@@ -15,6 +15,10 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
 
+* Purple labels are [buttons](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton)
+* Orange labels are [axis](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad)
+* Cyan labels are [D-Pad directions](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis)
+
 ### Environment Key
 * **E** = Unity Editor
 * **W** = Web Player
