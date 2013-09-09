@@ -1,4 +1,4 @@
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
 
 ### Description
 
@@ -20,4 +20,4 @@ enum XboxDPad
 
 ![DPadMap](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/XboxControllerAllDPad.svg/800px-XboxControllerAllDPad.svg.png)
 
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
