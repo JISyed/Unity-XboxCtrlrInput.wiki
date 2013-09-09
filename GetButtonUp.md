@@ -1,4 +1,4 @@
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
 
 ### Signature
 
@@ -43,4 +43,4 @@ public class MenuExample : MonoBehavior
 }
 ```
 
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
