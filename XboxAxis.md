@@ -1,4 +1,4 @@
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
 
 ### Description
 
@@ -24,4 +24,4 @@ enum XboxAxis
 
 ![AxisMap](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/XboxControllerAllAxis.svg/800px-XboxControllerAllAxis.svg.png)
 
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
