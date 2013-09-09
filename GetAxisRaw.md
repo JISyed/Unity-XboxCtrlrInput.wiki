@@ -23,6 +23,7 @@ The example demonstrates the use of `GetAxisRaw()` if you wanted a particular pl
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
@@ -45,8 +46,8 @@ public class PlayerExample : MonoBehavior
         prevAxisY = axisY;
         
         // Get the axis
-        axisX = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickX, playerNumber);
-        axisY = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickY, playerNumber);
+        axisX = XCI.GetAxis(XboxAxis.LeftStickX, playerNumber);
+        axisY = XCI.GetAxis(XboxAxis.LeftStickY, playerNumber);
         
         // Smooth the axis
         axisX = AxisSmoothing(axisX, prevAxisX);
