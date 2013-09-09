@@ -78,18 +78,18 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### Buttons
 
-* A, B, X, Y ( **P64** )
-* Start and Back ( **P64** )
-* LeftStick pressing ( **P64** )
-* RightStick pressing ( **P64** )
-* LeftBumper ( **P64** )
-* RightBumper ( **P64** )
+* A, B, X, Y ( **P32**, **P64** )
+* Start and Back ( **P32**, **P64** )
+* LeftStick pressing ( **P32**, **P64** )
+* RightStick pressing ( **P32**, **P64** )
+* LeftBumper ( **P32**, **P64** )
+* RightBumper ( **P32**, **P64** )
 
 
 ##### Axis
 
-* LeftStickX ( **P64** )
-* LeftStickY ( **P64** )
+* LeftStickX ( **P32**, **P64** )
+* LeftStickY ( **P32**, **P64** )
 
 
 ##### D-Pad
