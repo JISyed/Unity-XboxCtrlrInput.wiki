@@ -5,7 +5,7 @@
 
 ### Description
 
-For a introductory description of `XboxCtrlrInput`, refer to the [Description](https://github.com/JISyed/Unity-XboxCtrlrInput#decription) section of the Readme.
+For a introductory description of `XboxCtrlrInput`, refer to the [Description](https://github.com/JISyed/Unity-XboxCtrlrInput#decription) and [Goals](https://github.com/JISyed/Unity-XboxCtrlrInput#goals) section of the Readme.
 
 ### How to Use
 
