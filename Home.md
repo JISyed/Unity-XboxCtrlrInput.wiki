@@ -18,7 +18,7 @@
 
 1. Download the [XboxCtrlrInput class file](https://raw.github.com/JISyed/Unity-XboxCtrlrInput/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) (Right Click -> Save As...) and then put it into your Unity project under the `Assets/` folder. It can be anywhere in that folder.
 
-2. Next, take the a copy of Unity's Input Manager (either as a [text asset](https://raw.github.com/JISyed/Unity-XboxCtrlrInput/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/InputManager%20Copies/InputManagerText.asset) or as a [binary asset](https://github.com/JISyed/Unity-XboxCtrlrInput/raw/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/InputManager%20Copies/InputManagerBinary.asset) ). Place that copy into your project's `/ProjectSettings` folder. Then rename it `InputManager.asset`, this will replace the original file that was there. 
+2. Next, take the a copy of Unity's Input Manager (either as a [text asset](https://raw.github.com/JISyed/Unity-XboxCtrlrInput/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/InputManager%20Copies/InputManagerText.asset) or as a [binary asset](https://github.com/JISyed/Unity-XboxCtrlrInput/raw/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/InputManager%20Copies/InputManagerBinary.asset) ) (Right Click -> Save As...). Place that copy into your project's `/ProjectSettings` folder. Then rename it `InputManager.asset`, this will replace the original file that was there. 
 
 3. For any C# script where you want to Xbox input, place `using XboxCtrlrInput;` at the top of the script under `using UnityEngine;`.
 
