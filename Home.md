@@ -13,7 +13,7 @@ For a step-by-step explanation on how to use `XboxCtrlrInput`, refer to the [How
 
 ### Coding Reference
 
-For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) wiki page.
+For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) wiki page. A diagram showing all the labeled Xbox inputs can also be found there.
 
 ### What Works?
 
