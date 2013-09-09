@@ -50,6 +50,8 @@ The `XboxCtrlrInput` repo includes the necessary files to get Xbox input in Unit
 
 Get comprehensive information about what's in the demo the [Example Unity Project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) page.
 
+![ExampleProjectScreenshot](http://jibransyed.files.wordpress.com/2013/09/screen-shot-2013-09-09-at-3-24-24-pm.png?w=400)
+
 ### Coding Reference
 
 For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) page.
