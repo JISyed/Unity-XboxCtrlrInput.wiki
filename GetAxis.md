@@ -23,6 +23,7 @@ The example demonstrates the use of `GetAxis()` if you wanted a particular playe
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
@@ -34,8 +35,8 @@ public class PlayerExample : MonoBehavior
         // Move with the left stick
         Vector3 newPosition = transform.position;
         
-        float axisX = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickX, playerNumber);
-        float axisY = XboxCtrlrInput.GetAxis(XboxAxis.LeftStickY, playerNumber);
+        float axisX = XCI.GetAxis(XboxAxis.LeftStickX, playerNumber);
+        float axisY = XCI.GetAxis(XboxAxis.LeftStickY, playerNumber);
         
         float newPosX = newPosition.x + (axisX * walkingSpeed * Time.deltaTime);
         float newPosZ = newPosition.z + (axisY * walkingSpeed * Time.deltaTime);
