@@ -49,29 +49,29 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### Buttons
 
-* A, B, X, Y ( **E** )
-* Start and Back ( **E** )
-* LeftStick pressing ( **E** )
-* RightStick pressing ( **E** )
-* LeftBumper ( **E** )
-* RightBumper ( **E** )
+* A, B, X, Y ( **E**, **W** )
+* Start and Back ( **E**, **W** )
+* LeftStick pressing ( **E**, **W** )
+* RightStick pressing ( **E**, **W** )
+* LeftBumper ( **E**, **W** )
+* RightBumper ( **E**, **W** )
 
 
 ##### Axis
 
-* LeftStickX ( **E** )
-* LeftStickY ( **E** )
-* RightStickX ( **E** )
-* RightStickY ( **E** )
-* LeftTrigger ( **E** )
-* RightTrigger ( **E** )
+* LeftStickX ( **E**, **W** )
+* LeftStickY ( **E**, **W** )
+* RightStickX ( **E**, **W** )
+* RightStickY ( **E**, **W** )
+* LeftTrigger ( **E**, **W** )
+* RightTrigger ( **E**, **W** )
 
 ##### D-Pad
 
-* Up ( **E** )
-* Down ( **E** )
-* Left ( **E** )
-* Right ( **E** )
+* Up ( **E**, **W** )
+* Down ( **E**, **W** )
+* Left ( **E**, **W** )
+* Right ( **E**, **W** )
 
 
 ### Linux (Ubuntu 13.04 with default Xpad drivers)
