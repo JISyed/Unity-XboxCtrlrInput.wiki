@@ -49,18 +49,32 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### Buttons
 
-Coming soon.
+* A, B, X, Y ( **E** )
+* Start and Back ( **E** )
+* LeftStick pressing ( **E** )
+* RightStick pressing ( **E** )
+* LeftBumper ( **E** )
+* RightBumper ( **E** )
+
 
 ##### Axis
 
-Coming soon.
+* LeftStickX ( **E** )
+* LeftStickY ( **E** )
+* RightStickX ( **E** )
+* RightStickY ( **E** )
+* LeftTrigger ( **E** )
+* RightTrigger ( **E** )
 
 ##### D-Pad
 
-Coming soon.
+* Up ( **E** )
+* Down ( **E** )
+* Left ( **E** )
+* Right ( **E** )
 
 
-### Linux (Mostly Ubuntu)
+### Linux (Ubuntu 13.04 with default Xpad drivers)
 
 ##### Buttons
 
