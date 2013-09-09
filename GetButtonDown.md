@@ -23,6 +23,7 @@ The example demonstrates the use of `GetButtonDown()` if you wanted a particular
 
 ```csharp
 using UnityEngine;
+using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
@@ -30,7 +31,7 @@ public class PlayerExample : MonoBehavior
     
     void Update()
     {
-        if( XboxCtrlrInput.GetButtonDown(XboxButton.B, playerNumber) )
+        if( XCI.GetButtonDown(XboxButton.B, playerNumber) )
         {
             // Fire the missile!
             // This will only run once until the button is released and pressed down again.
