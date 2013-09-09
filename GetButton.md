@@ -30,7 +30,7 @@ public class PlayerExample : MonoBehavior
     
     void Update()
     {
-        if( XboxCtrlrInput.GetButton(XboxButton.A, playerNumber) )
+        if( XCI.GetButton(XboxButton.A, playerNumber) )
         {
             // Fire lasers here!
         }
