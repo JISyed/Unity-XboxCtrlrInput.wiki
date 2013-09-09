@@ -1,4 +1,4 @@
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
 
 ### Description
 
@@ -28,4 +28,4 @@ enum XboxButton
 
 ![ButtonMap](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/XboxControllerAllButtons.svg/800px-XboxControllerAllButtons.svg.png)
 
-[<- Go Back](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki#reference)
+[<- Back to Coding References](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference)
