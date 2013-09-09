@@ -1,3 +1,5 @@
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+
 ### Intro
 
 The example project provided in the repo demonstrates the capabilities of `XboxCtrlrInput`. The demo project requires Unity 4.2 or above because it makes use of features that became free in Unity 4.2, including text serialization and shadow rendering. It's located in the [`/XboxCtrlrInput`](https://github.com/JISyed/Unity-XboxCtrlrInput/tree/master/XboxCtrlrInput) folder, so when opening the project from Unity, select this folder.
@@ -51,3 +53,5 @@ Pressing on a D-Pad should shoot long black bullets that travel in the correspon
 The A, B, X, and Y buttons (i.e. the colored buttons) should shoot colored bullets that correspond to the button's color and direction on the controller. For example, Pressing the B button should spawn a red bullet going right. The picture below shows what happens when you press A.
 
 ![abxyScreen](http://jibransyed.files.wordpress.com/2013/09/screen-shot-2013-09-09-at-3-26-00-pm.png)
+
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
