@@ -99,7 +99,21 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ## Multiplayer Input
 
-* In the Unity player (i.e. a build), if a controller get's unplugged and you plug it back in the same port, the controller-to-player mapping should still work. Only tested with a native Windows build so far. Works in Mac editor if one controller is plugged in. *Not* tested in Windows editor. ( *Just tested Ubuntu 13.04. Unplug reliability does not work.* )
-* Assuming you ignored the player indicator lights on the Xbox controllers (see [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5)), the number of controllers plugged in does correspond to the number of players being controlled. For example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
+This is a list of multiplayer (and single player) features for getting joystick input. These features have nicknames for future reference.
+
+### Unplug Reliability
+
+If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
+
+* Only tested with a native Windows build so far. 
+* Works in Mac editor if one controller is plugged in. 
+* *Not* tested in Windows editor.
+* Does *not* work in Ubuntu 13.04.
+
+### Controller Number to Player Number Consistency
+
+Assuming you ignored the player indicator lights on the Xbox controllers (see [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5)), the number of controllers plugged in does correspond to the number of players being controlled. 
+
+ * For example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
 
 [<- Back to Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
