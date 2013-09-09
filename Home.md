@@ -20,8 +20,6 @@ It's not a [`MonoBehavior`](http://docs.unity3d.com/Documentation/ScriptReferenc
 
 **Note for Mac users:** Be sure to install [Tattie Bogle drivers](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver).  
 
-**Note for Linux users:** Instructions for getting the Wireless Xbox Controller to work on Ubuntu can be found on [this Ubuntu Answers post](http://askubuntu.com/questions/165210/how-do-i-get-a-wireless-xbox-360-controller-working).
-
 Better setup instructions coming soon.
 
 
