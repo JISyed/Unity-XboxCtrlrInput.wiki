@@ -46,47 +46,10 @@ Please refer to the [Issues page](https://github.com/JISyed/Unity-XboxCtrlrInput
 
 ### About the Example Unity Project
 
-Coming soon.
+The `XboxCtrlrInput` repo includes the necessary files to get Xbox input in Unity, as mentioned in "How To Use" section above. It also includes an example Unity project for demoing the capabilities. The project requires Unity 4.2 or above because it makes use of features that became free in Unity 4.2, including text serialization and shadow rendering.
+
+Get comprehensive information about what's in the demo the [Example Unity Project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) page.
 
 ### Coding Reference
 
-#### Enumerations
-
-<table>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton">XboxButton</a></code></th><td>Used to identify different Xbox buttons.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad">XboxDPad</code></a></th><td>Used to refer to the four D-Pad directions.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
-  </tr>
-</table>
-
-#### Static Variables
-
-There are none, as of yet anyway.
-
-#### Static Functions
-
-<table>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButton">GetButton()</a></code></th><td>Returns true if the specified button is held down.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButtonDown">GetButtonDown()</code></a></th><td>Returns true at the frame the specified button starts to press down (not held down).</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButtonUp">GetButtonUp()</code></a></th><td>Returns true at the frame the specified button is released.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetDPad">GetDPad()</code></a></th><td>Returns true if the specified D-Pad direction is pressed down.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxis">GetAxis()</code></a></th><td>Returns the analog number of the specified axis.</td>
-  </tr>
-  <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxisRaw">GetAxisRaw()</code></a></th><td>Returns the analog number of the specified axis without Unity's smoothing filter.</td>
-  </tr>
-</table>
+For code documentation, including information about the included enumerations and methods, check out the [Coding Reference](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Coding-Reference) page.
