@@ -103,6 +103,10 @@ This page is meant to tell end-users and developers what currently works. If som
 
 * LeftStickX ( **P32**, **P64** )
 * LeftStickY ( **P32**, **P64** )
+* RightStickX ( **P32**, **P64** )
+* RightStickY ( **P32** **P64** )
+* LeftTrigger ( **P32**, **P64** )
+* RightTrigger ( **P32**, **P64** )
 
 
 ##### D-Pad
