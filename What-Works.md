@@ -112,7 +112,6 @@ This page is meant to tell end-users and developers what currently works. If som
 ##### D-Pad
 
 * **Note:** *Currently testing with Wired Xbox Controller.*
-
 * ~~Up~~
 * ~~Down~~
 * Left ( **P32**, **P64** )
