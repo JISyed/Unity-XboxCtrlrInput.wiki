@@ -111,6 +111,7 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### D-Pad
 
+* **Note:** *Currently testing with Wired Xbox Controller.*
 * *No direction works as expected yet.*
 
 
