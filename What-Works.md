@@ -87,8 +87,6 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ### Linux (Ubuntu 13.04 with default Xpad drivers)
 
-**Note:** Unity Linux Player's input mapping isn't completely figured out yet. See [Issue #3](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/3)
-
 ##### Buttons
 
 * A, B, X, Y ( **P32**, **P64** )
