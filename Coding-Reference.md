@@ -4,7 +4,7 @@ This page features all the enumerations and classes that exist in the `XboxCtrlr
 
 ### Enumerations
 
-These are the enumerations that exist in the `XboxCtrlrInput` namespace.
+These enumerations exist in the `XboxCtrlrInput` namespace and are used to identify the different inputs of an Xbox 360 controller.
 
 <table>
   <tr>
@@ -20,7 +20,7 @@ These are the enumerations that exist in the `XboxCtrlrInput` namespace.
 
 ### The XCI Class
 
-The XCI class contains the following:
+The XCI class is responsible for retrieving input from an Xbox 360 controller given a particular method and its parameters. The class contains the following:
 
 #### Static Variables
 
