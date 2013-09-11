@@ -179,7 +179,7 @@ If one controller was plugged in before the game was open, adding a new controll
 * Mac ()
 * Linux ()
 
-Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html)
+Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html).
 
 * This assumes that all the controllers you wanted to plug in were plugged in before starting the game.
 * Not tested yet.
