@@ -120,7 +120,7 @@ This page is meant to tell end-users and developers what currently works. If som
 
 This is a list of multiplayer (and single player) features for getting joystick input. These features have nicknames for future reference.
 
-### Unplug Reliability
+### Single Joystick Unplug Reliability
 
 * Windows ( **P32**, **P64** )
 * Mac ( **E** )
@@ -128,22 +128,60 @@ This is a list of multiplayer (and single player) features for getting joystick 
 
 If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
 
-* Works on Windows native Unity Player
-* Works in Mac editor with any number of joysticks.
 * In Mac Web Player, unplugging sometimes swaps controller ID and player ID. 
-* *Not* tested in Windows editor.
 * Does *not* work in Ubuntu 13.04.
 
-### Controller Number to Player Number Consistency
+### Multiple Joystick Unplug Reliability
+
+* Windows ()
+* Mac ()
+* Linux ()
+
+If multiple controllers gets unplugged and you plug them back in the same ports, the controller-to-player mapping should still work. 
+
+* Not tested yet.
+
+
+### Pre-Game Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **W**, **P32**, **P64**)
 * Mac ( **E**, **W**, **P32** )
 * Linux ( **P32**, **P64** )
 
-Assuming you ignored the player indicator lights on the Xbox controllers (see [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5)), the number of controllers plugged in does correspond to the number of players being controlled. 
+The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *before* opening the game (for example, the [Example Demo](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project)) As an example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
 
- * For example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
  * This feature assumes that no controller was unplugged while the game was open.
- * As mentioned above, you have to ignore the player indicator light on your Xbox 360 controller. [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5) explains this.
+ * You have to ignore the player indicator light on your Xbox 360 controller when evaluating this feature. [Issue #5](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/5) explains this.
+
+### Post-Game Ctrlr# to Plyr# Consistency
+
+* Windows ()
+* Mac ()
+* Linux ()
+
+The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game. This is just a test to evaluate joystick reliability in-game. Depending on the complications, getting this to work might *not* be high priority.
+
+* Not tested yet.
+
+### Additional Joystick Connection Ctrlr# to Plyr# Consistency
+
+* Windows ()
+* Mac ()
+* Linux ()
+
+If one controller was plugged in before the game was open, adding a new controller during the game should still have a consistent player-to-controller mapping. For example, if the first joystick connected pre-game moves Player 1, then the new joystick connected during the game should be able to move Player 2.
+
+* Not tested yet.
+
+### Level Changing Ctrlr# to Player# Consistency
+
+* Windows ()
+* Mac ()
+* Linux ()
+
+Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html)
+
+* This assumes that all the controllers you wanted to plug in were plugged in before starting the game.
+* Not tested yet.
 
 [<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
