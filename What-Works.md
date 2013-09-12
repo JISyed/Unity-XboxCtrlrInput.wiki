@@ -132,17 +132,20 @@ If a controller gets unplugged and you plug it back in the same port, the contro
 * In Mac Web Player, unplugging sometimes swaps controller ID and player ID. This swapping usually occurs if the first connected player disconnects. For example, if two controllers are plugged in, and Player 1's controller disconnects, Player 2's controller starts to control Player 1 and the re-plugged controller will control Player 2.
 * On Windows and Linux, this feature only works for wireless controllers, *not* wired controllers.
 * On Windows, wired controllers get mapped to a joystick number inappropriate to the number of controllers plugged in. This newly mapped joystick number is generally unpredictable. For example, if controller 1 was wired and disconnected, reconnecting it could re-map it's player control to Player 3, Player 4, or maybe even a larger number depending on how many controllers were plugged in prior.
-* On Linux, a reconnected controller will simply not interact with the program.
+* On Linux, a reconnected wired controller will simply not interact with the program.
 
 ### Multiple Joystick Unplug Reliability
 
 * Windows ( **E**, **P32**, **P64** ) ( *Only for wireless controllers* )
-* Mac ()
-* Linux ()
+* Mac ( **E**, **W**, **P32** ) ( *Re-plug the controllers in the same order* )
+* Linux ( **P32**, **P64**) ( *Only for wireless controllers* )
 
 If multiple controllers gets unplugged and you plug them back in the same ports, the controller-to-player mapping should still work. 
 
-* Not tested yet.
+* On Mac, if all controllers were disconnected, be sure to reconnect the controllers in the same joystick number order originally assigned. Otherwise, there will be controller swapping.
+* On Windows and Linux, this feature only works for wireless controllers, *not* wired controllers.
+* On Windows, wired controllers get mapped to a joystick number inappropriate to the number of controllers plugged in. This newly mapped joystick number is generally unpredictable. For example, if controller 1 was wired and disconnected, reconnecting it could re-map it's player control to Player 3, Player 4, or maybe even a larger number depending on how many controllers were plugged in prior.
+* On Linux, a reconnected wired controller will simply not interact with the program.
 
 
 ### Pre-Game Ctrlr# to Plyr# Consistency
