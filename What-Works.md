@@ -133,6 +133,7 @@ If a controller gets unplugged and you plug it back in the same port, the contro
 * On Windows and Linux, this feature only works for wireless controllers, *not* wired controllers.
 * On Windows, wired controllers get mapped to a joystick number inappropriate to the number of controllers plugged in. This newly mapped joystick number is generally unpredictable. For example, if controller 1 was wired and disconnected, reconnecting it could re-map it's player control to Player 3, Player 4, or maybe even a larger number depending on how many controllers were plugged in prior.
 * On Linux, a reconnected wired controller will simply not interact with the program.
+* This feature does not work at all on the Windows Web Player.
 
 ### Multiple Joystick Unplug Reliability
 
@@ -146,13 +147,14 @@ If multiple controllers gets unplugged and you plug them back in the same ports,
 * On Windows and Linux, this feature only works for wireless controllers, *not* wired controllers.
 * On Windows, wired controllers get mapped to a joystick number inappropriate to the number of controllers plugged in. This newly mapped joystick number is generally unpredictable. For example, if controller 1 was wired and disconnected, reconnecting it could re-map it's player control to Player 3, Player 4, or maybe even a larger number depending on how many controllers were plugged in prior.
 * On Linux, a reconnected wired controller will simply not interact with the program.
+* This feature does not work at all on the Windows Web Player.
 
 
 ### Pre-Game Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **W**, **P32**, **P64**)
 * Mac ( **E**, **W**, **P32** )
-* Linux ( **P32**, **P64** )
+* Linux ( **P32**, **P64** ) 
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *before* opening the game (for example, the [Example Demo](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project)) As an example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
 
@@ -161,23 +163,25 @@ The number of controllers plugged in corresponds to the number of players being 
 
 ### Post-Game Ctrlr# to Plyr# Consistency
 
-* Windows ()
-* Mac ()
-* Linux ()
+* Windows ( **E**, **P32**, **P64**)
+* Mac ( **E**, **W**, **P32** )
+* Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game. This is just a test to evaluate joystick reliability in-game. Depending on the complications, getting this to work might *not* be high priority.
 
-* Not tested yet.
+* On Linux, this feature only works for wireless controllers, *not* wired controllers. Any connected wired controller will simply not interact with the program.
+* This feature does not work at all on the Windows Web Player.
 
 ### Additional Joystick Connection Ctrlr# to Plyr# Consistency
 
-* Windows ()
-* Mac ()
-* Linux ()
+* Windows ( **E**, **P32**, **P64**)
+* Mac ( **E**, **W**, **P32** )
+* Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If one controller was plugged in before the game was open, adding a new controller during the game should still have a consistent player-to-controller mapping. For example, if the first joystick connected pre-game moves Player 1, then the new joystick connected during the game should be able to move Player 2.
 
-* Not tested yet.
+* On Linux, this feature only works for wireless controllers, *not* wired controllers. Any newly connected wired controller will simply not interact with the program.
+* This feature does not work at all on the Windows Web Player.
 
 ### Level Changing Ctrlr# to Player# Consistency
 
