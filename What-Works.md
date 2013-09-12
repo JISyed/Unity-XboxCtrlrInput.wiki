@@ -119,22 +119,24 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ## Multiplayer Input
 
-This is a list of multiplayer (and single player) features for getting joystick input. These features have nicknames for future reference.
+This is a list of multiplayer (and single player) features for getting joystick input. These features have nicknames for future reference. When testing wireless controllers, they are turned off (by taking out the battery) to test reliability. The wireless receiver is *not* unplugged to test reliability. 
 
 ### Single Joystick Unplug Reliability
 
-* Windows ( **P32**, **P64** )
-* Mac ( **E** )
-* Linux ()
+* Windows ( **E**, **P32**, **P64** ) ( *Only for wireless controllers* )
+* Mac ( **E**, **W**, **P32** ) ( *Player swapping may occur* )
+* Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
 
-* In Mac Web Player, unplugging sometimes swaps controller ID and player ID. 
-* Does *not* work in Ubuntu 13.04.
+* In Mac Web Player, unplugging sometimes swaps controller ID and player ID. This swapping usually occurs if the first connected player disconnects. For example, if two controllers are plugged in, and Player 1's controller disconnects, Player 2's controller starts to control Player 1 and the re-plugged controller will control Player 2.
+* On Windows and Linux, this feature only works for wireless controllers, *not* wired controllers.
+* On Windows, wired controllers get mapped to a joystick number inappropriate to the number of controllers plugged in. This newly mapped joystick number is generally unpredictable. For example, if controller 1 was wired and disconnected, reconnecting it could re-map it's player control to Player 3, Player 4, or maybe even a larger number depending on how many controllers were plugged in prior.
+* On Linux, a reconnected controller will simply not interact with the program.
 
 ### Multiple Joystick Unplug Reliability
 
-* Windows ()
+* Windows ( **E**, **P32**, **P64** ) ( *Only for wireless controllers* )
 * Mac ()
 * Linux ()
 
