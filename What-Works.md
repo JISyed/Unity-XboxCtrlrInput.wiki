@@ -167,7 +167,7 @@ The number of controllers plugged in corresponds to the number of players being 
 * Mac ( **E**, **W**, **P32** )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
-The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game. This is just a test to evaluate joystick reliability in-game. Depending on the complications, getting this to work might *not* be high priority.
+The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game.
 
 * On Linux, this feature only works for wireless controllers, *not* wired controllers. Any connected wired controller will simply not interact with the program. See [Issue #9](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/9).
 * This feature does not work at all on the Windows Web Player. See [Issue #8](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/8).
