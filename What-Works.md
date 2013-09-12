@@ -45,6 +45,7 @@ This page is meant to tell end-users and developers what currently works. If som
 * RightStickY ( **E**, **W**, **P32**, **P64** )
 * LeftTrigger ( **E**, **W**, **P32**, **P64** )
 * RightTrigger ( **E**, **W**, **P32**, **P64** )
+* **Note:** *Trigger input not working on Windows with multiple controllers. Refer to [Issue #4](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/4)*
 
 ##### D-Pad
 
