@@ -53,6 +53,6 @@ There are none, as of yet anyway.
 
 ![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
 
-This is a map of all the inputs that `XboxCtrlrInput` intends on supporting. The purple labels are [buttons](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton), the orange labels are [axis](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad), and the cyan labels are the [D-Pad directions](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis).
+This is a map of all the inputs that `XboxCtrlrInput` intends on supporting. The purple labels are [buttons](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxButton), the orange labels are [axis](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis), and the cyan labels are the [D-Pad directions](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad).
 
 [<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
