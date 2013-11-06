@@ -110,7 +110,6 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ##### D-Pad
 
-* **Note:** *Does not work with wireless controllers yet. See [Issue #7](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/7).*
 * Up ( **P32**, **P64** )
 * Down ( **P32**, **P64** )
 * Left ( **P32**, **P64** )
