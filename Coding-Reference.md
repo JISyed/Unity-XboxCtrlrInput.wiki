@@ -47,6 +47,12 @@ There are none, as of yet anyway.
   <tr>
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxisRaw">GetAxisRaw()</code></a></th><td>Returns the analog number of the specified axis without Unity's smoothing filter.</td>
   </tr>
+<tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxisRaw">GetNumPluggedCtrlrs()</code></a></th><td>Returns the number of Xbox controllers plugged to the computer.</td>
+  </tr>
+<tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxisRaw">DEBUG_LogControllerNames()</code></a></th><td>DEBUG function. Log all controller names to Unity's console.</td>
+  </tr>
 </table>
 
 ### Input Map
