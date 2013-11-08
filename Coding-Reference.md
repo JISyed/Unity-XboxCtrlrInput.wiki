@@ -51,7 +51,7 @@ There are none, as of yet anyway.
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetNumPluggedCtrlrs">GetNumPluggedCtrlrs()</code></a></th><td>Returns the number of Xbox controllers plugged to the computer.</td>
   </tr>
 <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/DEBUG_LogControllerNames">DEBUG_LogControllerNames()</code></a></th><td>DEBUG function. Log all controller names to Unity's console.</td>
+    <th><code>DEBUG_LogControllerNames()</code></th><td>DEBUG function. Log all controller names to Unity's console.</td>
   </tr>
 </table>
 
