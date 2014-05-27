@@ -8,7 +8,7 @@ static int GetNumPluggedCtrlrs();
 
 ### Description
 
-`GetNumPluggedCtrlrs()` returns the number of Xbox controllers plugged into the computer. If on Windows, XInput's record keeping is used to look for connected Xbox controllers. On other platforms, XCI counts joysticks that have "Xbox" or "XBOX" in its name.
+`GetNumPluggedCtrlrs()` returns the number of Xbox controllers plugged into the computer. If on Windows, XInput's record keeping is used to look for connected Xbox controllers. On other platforms, XCI counts joysticks that have "Xbox", "XBOX", or "Microsoft" in its name.
 
 ### Example 
 
