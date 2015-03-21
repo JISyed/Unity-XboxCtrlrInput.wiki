@@ -4,6 +4,7 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ## Software Compatibility
 
+* WARNING: XboxCtrlrInput does not work in Unity 5! (Only tested on Windows)
 * The code in [`XboxCtrlrInput.cs`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) should work in Unity 4.x and above. 
 * It might work in previous versions as long as they support joystick input.
 * The [example project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) requires Unity 4.3 or above (mostly due to the free text asset serialization).
