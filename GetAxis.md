@@ -15,7 +15,7 @@ static float GetAxis(XboxAxis axis, XboxController controller);
 
  * `XboxAxis axis` : An identifier for the specified Xbox axis you want to test. Please refer to [XboxAxis](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis) for all the available axis. Usually one controller stick is composed of two axis each.
 
- * `XboxController controller` : An identifier for the specific controller on which to test the axis. If this parameter isn't provided, all connected controllers will be tested for the specified axis. It is recommended to omit this parameter if you are making a single player game.
+ * `XboxController controller` : An identifier for the specific controller on which to test the axis. If this parameter isn't provided, all connected controllers will be tested for the specified axis. It is recommended to omit this parameter if you are making a single player game. Please refer to [XboxController](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxController) for all possible controllers.
 
 ### Example 
 
