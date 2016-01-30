@@ -27,7 +27,7 @@ using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
-    public int XboxController controller = XboxController.First;
+    public int XboxController playerNumber = XboxController.First;
     
     void Update()
     {
