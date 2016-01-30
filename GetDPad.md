@@ -4,7 +4,7 @@
 
 ```csharp
 static bool GetDPad(XboxDPad padDirection);
-static bool GetDPad(XboxDPad padDirection, int controllerNumber);
+static bool GetDPad(XboxDPad padDirection, XboxController controller);
 ```
 
 ### Description
@@ -15,7 +15,7 @@ static bool GetDPad(XboxDPad padDirection, int controllerNumber);
 
  * `XboxDPad padDirection` : An identifier for the specified D-Pad direction you want to test. Please refer to [XboxDPad](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad).
 
- * `int controllerNumber` : An identifier for the specific controller on which to test the D-Pad. If this parameter isn't provided, all connected controllers will be tested for the specified D-Pad direction. It is recommended to omit this parameter if you are making a single player game.
+ * `XboxController controller` : An identifier for the specific controller on which to test the D-Pad. If this parameter isn't provided, all connected controllers will be tested for the specified D-Pad direction. It is recommended to omit this parameter if you are making a single player game.
 
 ### Example 
 
@@ -27,7 +27,7 @@ using XboxCtrlrInput;
 
 public class PlayerExample : MonoBehavior
 {
-    public int playerNumber = 1;
+    public XboxController playerNumber = XboxController.First;
     public float walkingSpeed = 7.0f;    
 
     void Update()
