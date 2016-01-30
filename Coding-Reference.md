@@ -16,6 +16,9 @@ These enumerations exist in the `XboxCtrlrInput` namespace and are used to ident
   <tr>
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxAxis">XboxAxis</code></a></th><td>Used to identify all of the Xbox's analog inputs.</td>
   </tr>
+  <tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxController">XboxController</code></a></th><td>Used to identify the controller number (aka player number).</td>
+  </tr>
 </table>
 
 ### The XCI Class
