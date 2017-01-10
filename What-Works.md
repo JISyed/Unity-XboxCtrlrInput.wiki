@@ -4,7 +4,7 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ## Software Compatibility
 
-* The code in [`XboxCtrlrInput.cs`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) and the [example project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) should work in Unity 5.x and above. (No guarantee if it will work in Unity 4.x or earlier!)
+* The code in [`XboxCtrlrInput.cs`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) and the [example project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) should work in Unity 5.3 and above.
 * This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.
 
 ## Mappings
@@ -19,67 +19,68 @@ This page is meant to tell end-users and developers what currently works. If som
 
 ### Environment Key
 * **E** = Unity Editor
-* **W** = Web Player
 * **P32** = Native Unity 32-bit Player
 * **P64** = Native Unity 64-bit Player
+
+Notice: Unity Web Player Support is discontinued.
 
 ### Windows
 
 ##### Buttons
 
-* A, B, X, Y ( **E**, **W**, **P32**, **P64** )
-* Start and Back ( **E**, **W**, **P32**, **P64** )
-* LeftStick pressing ( **E**, **W**, **P32**, **P64** )
-* RightStick pressing ( **E**, **W**, **P32**, **P64** )
-* LeftBumper ( **E**, **W**, **P32**, **P64** )
-* RightBumper ( **E**, **W**, **P32**, **P64** )
+* A, B, X, Y ( **E**, **P32**, **P64** )
+* Start and Back ( **E**, **P32**, **P64** )
+* LeftStick pressing ( **E**, **P32**, **P64** )
+* RightStick pressing ( **E**, **P32**, **P64** )
+* LeftBumper ( **E**, **P32**, **P64** )
+* RightBumper ( **E**, **P32**, **P64** )
 
 
 ##### Axis
 
-* LeftStickX ( **E**, **W**, **P32**, **P64** )
-* LeftStickY ( **E**, **W**, **P32**, **P64** )
-* RightStickX ( **E**, **W**, **P32**, **P64** )
-* RightStickY ( **E**, **W**, **P32**, **P64** )
-* LeftTrigger ( **E**, **W**, **P32**, **P64** )
-* RightTrigger ( **E**, **W**, **P32**, **P64** )
-* **Note:** *Trigger input not working on Windows web builds with multiple controllers. Refer to [Issue #10](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/10)*
+* LeftStickX ( **E**, **P32**, **P64** )
+* LeftStickY ( **E**, **P32**, **P64** )
+* RightStickX ( **E**, **P32**, **P64** )
+* RightStickY ( **E**, **P32**, **P64** )
+* LeftTrigger ( **E**, **P32**, **P64** )
+* RightTrigger ( **E**, **P32**, **P64** )
+
 
 ##### D-Pad
 
-* Up ( **E**, **W**, **P32**, **P64** )
-* Down ( **E**, **W**, **P32**, **P64** )
-* Left ( **E**, **W**, **P32**, **P64** )
-* Right ( **E**, **W**, **P32**, **P64** )
+* Up ( **E**, **P32**, **P64** )
+* Down ( **E**, **P32**, **P64** )
+* Left ( **E**, **P32**, **P64** )
+* Right ( **E**, **P32**, **P64** )
 
 
 ### Mac OSX
 
 ##### Buttons
 
-* A, B, X, Y ( **E**, **W**, **P32**, **P64** )
-* Start and Back ( **E**, **W**, **P32**, **P64** )
-* LeftStick pressing ( **E**, **W**, **P32**, **P64** )
-* RightStick pressing ( **E**, **W**, **P32**, **P64** )
-* LeftBumper ( **E**, **W**, **P32**, **P64** )
-* RightBumper ( **E**, **W**, **P32**, **P64** )
+* A, B, X, Y ( **E**, **P32**, **P64** )
+* Start and Back ( **E**, **P32**, **P64** )
+* LeftStick pressing ( **E**, **P32**, **P64** )
+* RightStick pressing ( **E**, **P32**, **P64** )
+* LeftBumper ( **E**, **P32**, **P64** )
+* RightBumper ( **E**, **P32**, **P64** )
 
 
 ##### Axis
 
-* LeftStickX ( **E**, **W**, **P32**, **P64** )
-* LeftStickY ( **E**, **W**, **P32**, **P64** )
-* RightStickX ( **E**, **W**, **P32**, **P64** )
-* RightStickY ( **E**, **W**, **P32**, **P64** )
-* LeftTrigger ( **E**, **W**, **P32**, **P64** )
-* RightTrigger ( **E**, **W**, **P32**, **P64** )
+* LeftStickX ( **E**, **P32**, **P64** )
+* LeftStickY ( **E**, **P32**, **P64** )
+* RightStickX ( **E**, **P32**, **P64** )
+* RightStickY ( **E**, **P32**, **P64** )
+* LeftTrigger ( **E**, **P32**, **P64** )
+* RightTrigger ( **E**, **P32**, **P64** )
 
 ##### D-Pad
 
-* Up ( **E**, **W**, **P32**, **P64** )
-* Down ( **E**, **W**, **P32**, **P64** )
-* Left ( **E**, **W**, **P32**, **P64** )
-* Right ( **E**, **W**, **P32**, **P64** )
+* Up ( **E**, **P32**, **P64** )
+* Down ( **E**, **P32**, **P64** )
+* Left ( **E**, **P32**, **P64** )
+* Right ( **E**, **P32**, **P64** )
 
 
 ### Linux (Ubuntu 13.04 with default Xpad drivers)
@@ -119,32 +120,30 @@ This is a list of multiplayer (and single player) features for getting joystick 
 ### Single Joystick Unplug Reliability
 
 * Windows ( **E**, **P32**, **P64** )
-* Mac ( **E**, **W**, **P32** ) ( *Player swapping may occur* )
+* Mac ( **E**, **P32**, **P64** ) ( *Player swapping may occur* )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
 
-* In Mac Web Player, unplugging sometimes swaps controller ID and player ID. This swapping usually occurs if the first connected player disconnects. For example, if two controllers are plugged in, and Player 1's controller disconnects, Player 2's controller starts to control Player 1 and the re-plugged controller will control Player 2.
 * On Linux, a reconnected wired controller will simply not interact with the program. See [Issue #9](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/9).
-* This feature does not work at all on the Windows Web Player. See [Issue #8](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/8).
+
 
 ### Multiple Joystick Unplug Reliability
 
 * Windows ( **E**, **P32**, **P64** )
-* Mac ( **E**, **W**, **P32** ) ( *Re-plug the controllers in the same order* )
+* Mac ( **E**, **P32**, **P64** ) ( *Re-plug the controllers in the same order* )
 * Linux ( **P32**, **P64**) ( *Only for wireless controllers* )
 
 If multiple controllers gets unplugged and you plug them back in the same ports, the controller-to-player mapping should still work. 
 
 * On Mac, if all controllers were disconnected, be sure to reconnect the controllers in the same joystick number order originally assigned. Otherwise, there will be controller swapping.
 * On Linux, a reconnected wired controller will simply not interact with the program. See [Issue #9](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/9).
-* This feature does not work at all on the Windows Web Player. See [Issue #8](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/8).
 
 
 ### Pre-Game Ctrlr# to Plyr# Consistency
 
-* Windows ( **E**, **W**, **P32**, **P64**)
-* Mac ( **E**, **W**, **P32** )
+* Windows ( **E**, **P32**, **P64**)
+* Mac ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) 
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *before* opening the game (for example, the [Example Demo](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project)) As an example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
@@ -155,29 +154,29 @@ The number of controllers plugged in corresponds to the number of players being 
 ### Post-Game Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **P32**, **P64**)
-* Mac ( **E**, **W**, **P32** )
+* Mac ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game.
 
 * On Linux, this feature only works for wireless controllers, *not* wired controllers. Any connected wired controller will simply not interact with the program. See [Issue #9](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/9).
-* This feature does not work at all on the Windows Web Player. See [Issue #8](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/8).
+
 
 ### Additional Joystick Connection Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **P32**, **P64**)
-* Mac ( **E**, **W**, **P32** )
+* Mac ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If one controller was plugged in before the game was open, adding a new controller during the game should still have a consistent player-to-controller mapping. For example, if the first joystick connected pre-game moves Player 1, then the new joystick connected during the game should be able to move Player 2.
 
 * On Linux, this feature only works for wireless controllers, *not* wired controllers. Any newly connected wired controller will simply not interact with the program. See [Issue #9](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/9).
-* This feature does not work at all on the Windows Web Player. See [Issue #8](https://github.com/JISyed/Unity-XboxCtrlrInput/issues/8).
+
 
 ### Level Changing Ctrlr# to Player# Consistency
 
-* Windows ( **E**, **W**, **P32**, **P64** )
-* Mac ( **E**, **W**, **P32** )
+* Windows ( **E**, **P32**, **P64** )
+* Mac ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** )
 
 Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html).
