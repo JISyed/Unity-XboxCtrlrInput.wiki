@@ -9,7 +9,7 @@ static bool GetDPadUp(XboxDPad padDirection, XboxController controller);
 
 ### Description
 
-`GetButtonUp()` returns `true` the moment the specified D-Pad direction was released. The D-Pad had to be pressed down prior, and then released. It will return false any frame after the moment the direction was released. This is useful for interacting with menu selection with an Xbox controller, for example.
+`GetDPadUp()` returns `true` the moment the specified D-Pad direction was released. The D-Pad had to be pressed down prior, and then released. It will return false any frame after the moment the direction was released. This is useful for interacting with menu selection with an Xbox controller, for example.
 
 ### Parameters
 
