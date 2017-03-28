@@ -42,8 +42,17 @@ There are none, as of yet anyway.
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetButtonUp">GetButtonUp()</code></a></th><td>Returns true at the frame the specified button is released.</td>
   </tr>
   <tr>
-    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetDPad">GetDPad()</code></a></th><td>Returns true if the specified D-Pad direction is pressed down.</td>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetDPad">GetDPad()</code></a></th><td>Returns true if the specified D-Pad direction is held down.</td>
   </tr>
+
+<tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetDPadDown">GetDPadDown()</code></a></th><td>Returns true if the specified D-Pad direction starts to press down (not held down).</td>
+  </tr>
+
+<tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetDPadUp">GetDPadUp()</code></a></th><td>Returns true if the specified D-Pad direction is released.</td>
+  </tr>
+
   <tr>
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetAxis">GetAxis()</code></a></th><td>Returns the analog number of the specified axis.</td>
   </tr>
