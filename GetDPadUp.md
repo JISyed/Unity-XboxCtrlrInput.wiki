@@ -13,7 +13,7 @@ static bool GetDPadUp(XboxDPad padDirection, XboxController controller);
 
 ### Precautions!
 
-Be aware that `GetDPadDown()` currently doesn't work with wired controllers on Linux. See [this merge request](https://github.com/JISyed/Unity-XboxCtrlrInput/pull/11) for more information.
+Be aware that `GetDPadUp()` currently doesn't work with wired controllers on Linux. See [this merge request](https://github.com/JISyed/Unity-XboxCtrlrInput/pull/11) for more information.
 
 ### Parameters
 
