@@ -11,6 +11,10 @@ static bool GetDPadDown(XboxDPad padDirection, XboxController controller);
 
 `GetDPadDown()` returns `true` the single moment the specified D-Pad direction was pressed down. If the specified direction was pressed down after that moment, it will return `false`. It will return `true` again if the direction was released and then pressed down again. This is useful if you want the player to press down a specific direction, but didn't intend for the button to be *held* down.
 
+### Precautions!
+
+Be aware that `GetDPadDown()` currently doesn't work with wired controllers on Linux. See [this merge request](https://github.com/JISyed/Unity-XboxCtrlrInput/pull/11) for more information.
+
 ### Parameters
 
  * `XboxDPad padDirection` : An identifier for the specified D-Pad direction you want to test. Please refer to [XboxDPad](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/XboxDPad).
