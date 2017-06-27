@@ -63,6 +63,9 @@ There are none, as of yet anyway.
     <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/GetNumPluggedCtrlrs">GetNumPluggedCtrlrs()</code></a></th><td>Returns the number of Xbox controllers plugged to the computer.</td>
   </tr>
 <tr>
+    <th><code><a href="https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/IsPluggedIn">IsPluggedIn()</code></a></th><td>WINDOWS ONLY! Checks if a specified controller is plugged in.</td>
+  </tr>
+<tr>
     <th><code>DEBUG_LogControllerNames()</code></th><td>DEBUG function. Log all controller names to Unity's console.</td>
   </tr>
 </table>
