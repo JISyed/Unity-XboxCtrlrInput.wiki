@@ -2,13 +2,17 @@
 
 ### Description
 
-`enum XboxButton` identifies the different players that are plugged into the computer.
+`enum XboxController` identifies the different players that are plugged into the computer.
 
- - `XboxButton.First` corresponds to Player 1
- - `XboxButton.Second` corresponds to player 2
- - `XboxButton.Third` corresponds to player 3
- - `XboxButton.Fourth` corresponds to player 4
- - `XboxButton.All` corresponds to any player. This is recommended for single player games.
+ - `XboxController.First` corresponds to Player 1
+ - `XboxController.Second` corresponds to player 2
+ - `XboxController.Third` corresponds to player 3
+ - `XboxController.Fourth` corresponds to player 4
+ - `XboxController.Any` corresponds to any player. This is recommended for single player games.
+
+DEPRECATED:
+ - `XboxController.All` corresponds to any player. This is deprecated. Use `XboxController.Any` instead.
+ 
 
 
 ### Contents
@@ -16,7 +20,10 @@
 ```csharp
 public enum XboxButton
 {
+    [System.Obsolete]
     All = 0,
+
+    Any = 0,
     First = 1,
     Second = 2,
     Third = 3,
