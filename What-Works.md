@@ -7,9 +7,13 @@ This page is meant to tell end-users and developers what currently works. If som
 * The code in [`XboxCtrlrInput.cs`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) and the [example project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) should work in Unity 5.3 and above.
 * This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.
 
-## Mappings
+## Vibration Output
 
-### Input Map
+XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
+
+## Input Mappings
+
+### Controller Map
 
 ![XboxInputMap](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/XboxControllerAllLabels.svg/750px-XboxControllerAllLabels.svg.png)
 
@@ -182,9 +186,5 @@ If one controller was plugged in before the game was open, adding a new controll
 Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html).
 
 * This assumes that all the controllers you wanted to plug in were plugged in before starting the game.
-
-## Vibration Output
-
-XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
 
 [<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
