@@ -1,4 +1,5 @@
-> **In Summary:** *XboxCtrlrInput does not support controller vibration output. For more details, read below.*
+> **In Summary:**  
+> *XboxCtrlrInput does not support controller vibration output. For more details, read below.*
 
 Because XboxCtrlrInput is targeted at Windows, macOS, and Linux, its goal is to have as many features in common as possible. In brief, controller vibration output (or just "vibration" for short) is only natively available on Windows, and only through the underlying [XInput.NET](https://github.com/speps/XInputDotNet) API.
 
