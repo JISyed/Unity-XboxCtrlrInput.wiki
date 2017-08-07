@@ -19,8 +19,7 @@ For code documentation, including information about the included enumerations an
 
 If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) wiki page. Compatibility information can also be found there.
 
-**XboxCtrlrInput & Vibration:**
-
+> **XboxCtrlrInput & Vibration:**
 XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
 
 ### Issues
@@ -38,4 +37,4 @@ Get comprehensive information about what's in the demo the [Example Unity Projec
 
 ### License
 
-Everything in this repo is Public Domain. Read [`UNLICENSE.md`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/UNLICENSE.md) for more information.
+All files in this repo *(except XInput.NET interface files and binaries)* are Public Domain. Read [`UNLICENSE.md`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/UNLICENSE.md) for more information.
