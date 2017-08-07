@@ -5,3 +5,6 @@ Because XboxCtrlrInput is targeted at Windows, macOS, and Linux, its goal is to 
 Because of this, XboxCtrlrInput doesn't support vibration on any platform. The only way for such support to exist is that someone has to make Xbox Controller vibration API for macOS and Linux, in C#, to be able to access such a feature. I don't work that deep into input APIs and thus am not capable of doing that.
 
 However, because XboxCtlrInput is open-source, developers could add such functionality for their own projects on Windows. This requires you to understand XCI and XInput.NET methods for accessing the vibration motors.
+
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
+[<- Back to the What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works)
