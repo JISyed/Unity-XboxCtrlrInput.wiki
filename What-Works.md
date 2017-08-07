@@ -58,7 +58,7 @@ Notice: Unity Web Player Support is discontinued.
 * Right ( **E**, **P32**, **P64** )
 
 
-### Mac OSX
+### macOS
 
 ##### Buttons
 
