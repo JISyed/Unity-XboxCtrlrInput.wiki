@@ -183,4 +183,8 @@ Assuming that the controllers are mapped to the correct player numbers, restarti
 
 * This assumes that all the controllers you wanted to plug in were plugged in before starting the game.
 
+## Vibration Output
+
+XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
+
 [<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
