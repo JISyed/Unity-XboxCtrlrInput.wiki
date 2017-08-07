@@ -19,8 +19,8 @@ For code documentation, including information about the included enumerations an
 
 If you want to find out what currently works (such as button mappings), refer to the [What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works) wiki page. Compatibility information can also be found there.
 
-> **XboxCtrlrInput & Vibration:**
-XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
+> **Note about Vibration Support:**  
+> XboxCtrlrInput does not support controller vibration output. More information can be read here: [Concerning Vibration Output](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/Concerning-Vibration-Output)
 
 ### Issues
 
