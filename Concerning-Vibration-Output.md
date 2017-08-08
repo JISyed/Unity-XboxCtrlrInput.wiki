@@ -1,3 +1,6 @@
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)  
+[<- Back to the What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works)
+
 > **In Summary:**  
 > *XboxCtrlrInput does not support controller vibration output. For more details, read below.*
 
@@ -7,6 +10,5 @@ Because of this, XboxCtrlrInput doesn't support vibration on any platform. The o
 
 However, because XboxCtlrInput is open-source, developers could add such functionality for their own projects on Windows. This requires you to understand XCI and XInput.NET methods for accessing the vibration motors.
 
-[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)
-
+[<- Back to the Wiki](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki)  
 [<- Back to the What Works](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/What-Works)
