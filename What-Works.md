@@ -5,7 +5,7 @@ This page is meant to tell end-users and developers what currently works. If som
 ## Software Compatibility
 
 * The code in [`XboxCtrlrInput.cs`](https://github.com/JISyed/Unity-XboxCtrlrInput/blob/master/XboxCtrlrInput/Assets/XboxCtrlrInputPackage/XboxCtrlrInput.cs) and the [example project](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project) should work in Unity 5.3 and above.
-* This class was mostly designed for desktop OS games in mind (Mac/Windows/Linux). This probably won't work for console or mobile development.
+* This class was mostly designed for desktop OS games in mind (macOS/Windows/Linux). This probably won't work for console or mobile development.
 
 ## Vibration Output
 
@@ -124,7 +124,7 @@ This is a list of multiplayer (and single player) features for getting joystick 
 ### Single Joystick Unplug Reliability
 
 * Windows ( **E**, **P32**, **P64** )
-* Mac ( **E**, **P32**, **P64** ) ( *Player swapping may occur* )
+* macOS ( **E**, **P32**, **P64** ) ( *Player swapping may occur* )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If a controller gets unplugged and you plug it back in the same port, the controller-to-player mapping should still work. 
@@ -135,7 +135,7 @@ If a controller gets unplugged and you plug it back in the same port, the contro
 ### Multiple Joystick Unplug Reliability
 
 * Windows ( **E**, **P32**, **P64** )
-* Mac ( **E**, **P32**, **P64** ) ( *Re-plug the controllers in the same order* )
+* macOS ( **E**, **P32**, **P64** ) ( *Re-plug the controllers in the same order* )
 * Linux ( **P32**, **P64**) ( *Only for wireless controllers* )
 
 If multiple controllers gets unplugged and you plug them back in the same ports, the controller-to-player mapping should still work. 
@@ -147,7 +147,7 @@ If multiple controllers gets unplugged and you plug them back in the same ports,
 ### Pre-Game Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **P32**, **P64**)
-* Mac ( **E**, **P32**, **P64** )
+* macOS ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) 
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *before* opening the game (for example, the [Example Demo](https://github.com/JISyed/Unity-XboxCtrlrInput/wiki/The-Example-Unity-Project)) As an example, if you plug two controllers in, Player 1 and Player 2 should be able to move. Players 3 and 4 should not move in this example.
@@ -158,7 +158,7 @@ The number of controllers plugged in corresponds to the number of players being 
 ### Post-Game Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **P32**, **P64**)
-* Mac ( **E**, **P32**, **P64** )
+* macOS ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 The number of controllers plugged in corresponds to the number of players being controlled when you plug in the controllers *after* opening the game.
@@ -169,7 +169,7 @@ The number of controllers plugged in corresponds to the number of players being 
 ### Additional Joystick Connection Ctrlr# to Plyr# Consistency
 
 * Windows ( **E**, **P32**, **P64**)
-* Mac ( **E**, **P32**, **P64** )
+* macOS ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** ) ( *Only for wireless controllers* )
 
 If one controller was plugged in before the game was open, adding a new controller during the game should still have a consistent player-to-controller mapping. For example, if the first joystick connected pre-game moves Player 1, then the new joystick connected during the game should be able to move Player 2.
@@ -180,7 +180,7 @@ If one controller was plugged in before the game was open, adding a new controll
 ### Level Changing Ctrlr# to Player# Consistency
 
 * Windows ( **E**, **P32**, **P64** )
-* Mac ( **E**, **P32**, **P64** )
+* macOS ( **E**, **P32**, **P64** )
 * Linux ( **P32**, **P64** )
 
 Assuming that the controllers are mapped to the correct player numbers, restarting or changing the level should keep that mapping consistent. In Unity, levels are restarted or changed with [`Application.LoadLevel()`](http://docs.unity3d.com/Documentation/ScriptReference/Application.LoadLevel.html).
